@@ -1,6 +1,6 @@
 # Vault Awaiter Docker image
 
-[![License](https://img.shields.io/github/license/andriibratanin/VaultAwaiter?style=flat-square)](LICENSE.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE.md)
 [![Docker Base Image](https://img.shields.io/badge/Base%20Image-alpine%2Fcurl-blue?style=flat-square&logo=docker)](https://hub.docker.com/r/alpine/curl)
 [![Shell](https://img.shields.io/badge/Shell-POSIX%20sh-lightgrey?style=flat-square&logo=gnubash)]()
 [![Docker Compose](https://img.shields.io/badge/Docker%20Compose-Compatible-blue?style=flat-square&logo=docker)](https://docs.docker.com/compose/)
