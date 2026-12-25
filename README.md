@@ -47,6 +47,7 @@ services:
       vault-awaiter:
         condition: service_completed_successfully
 ```
+Take a note the Vault is not a part of the provided Compose stack (it is **supposed** to run separately in a separate one or somewhere else).
 
 **Prerequisites:**
 - Docker installed.
