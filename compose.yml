@@ -1,0 +1,21 @@
+# This is the example Compose demonstrating how to integrate Vault Awaiter into your stacks
+# Prerequisite: vault-awaiter Docker image must be built already
+# Prerequisite: fix VAULT_ADDR value to correspond to your infrastructure
+
+services:
+  vault-awaiter:
+    image: "${DOCKER_IMAGE}"
+    environment:
+      - VAULT_ADDR=http://vault:8200
+      - VAULT_ENDPOINT=/v1/sys/health
+      - INTERVAL=3
+      - TIMEOUT=300
+    restart: "no"
+
+  app:
+    image: alpine:3.25
+    command: ["echo", "Hooray! It works :)"]
+    depends_on:
+      vault-awaiter:
+        condition: service_completed_successfully
+    restart: "no"
