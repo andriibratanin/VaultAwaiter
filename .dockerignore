@@ -1,0 +1,19 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Documentation and legal files
+LICENSE.md
+TRADEMARK.md
+README.md
+
+# Compose files
+compose.yml
+compose.yaml
+docker-compose.yml
+docker-compose.yaml
+
+# Shell scripts (except the container entrypoint)
+*.sh
+!vault-awaiter.sh
